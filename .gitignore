@@ -1,0 +1,12 @@
+# Konfigurasi database lokal tiap anggota
+.env
+config/database.php
+
+# Folder library / dependency (ukuran besar)
+vendor/
+node_modules/
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
