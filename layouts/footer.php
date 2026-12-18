@@ -1,7 +1,7 @@
 <footer class="main-footer">
-    <strong>OBE SIAKAD - Kelompok 3</strong>
+    <strong>OBE SIAKAD</strong>
     <div class="float-right d-none d-sm-inline-block">
-      <b>AdminLTE</b> 3.2
+      <b>Versi</b> 1.0.0
     </div>
   </footer>
 </div>
